@@ -15,17 +15,17 @@
 ## Battle of the Bots 🆚
 
 ### Summary
-| Player | \# of Wins / 959 | Percentage |
+| Player | \# of Wins / 960 | Percentage |
 | ------ | ---------------- | ---------- |
-| 🏆🙋🏾‍♀️ | 6 | 0.63% |
-| 🎭 | 13 | 1.36% |
-| 🤖 | 214 | 22.31% |
+| 🏆🙋🏾‍♀️ | 6 | 0.62% |
+| 🎭 | 13 | 1.35% |
+| 🤖 | 214 | 22.29% |
 ||
-| 🙋🏾‍♀️🎭 | 272 | 28.36% |
-| 🙋🏾‍♀️🤖 | 6 | 0.63% |
+| 🙋🏾‍♀️🎭 | 273 | 28.44% |
+| 🙋🏾‍♀️🤖 | 6 | 0.62% |
 | 🎭🤖 | 22 | 2.29% |
 ||
-| 🪢 | 426 | 44.42% |
+| 🪢 | 426 | 44.38% |
 ||
 
 ### Groundhog Day 🔁
@@ -2066,4 +2066,5 @@
 | **1997** | -> | | `U09BUkUK`<br>`SElQTFkK`<br>`RElPREUK` | ⬛🟨⬛⬛🟩<br>⬛🟩⬛⬛⬛<br>🟩🟩🟩🟩🟩 | `U0xBVEUK`<br>`R1JPSU4K`<br>`RElPREUK` | ⬛⬛⬛⬛🟩<br>⬛⬛🟩🟨⬛<br>🟩🟩🟩🟩🟩 | 🪢 |
 | **1998** | -> | | `U09BUkUK`<br>`TFlOQ0gK`<br>`U01PS1kK` | 🟩🟨⬛⬛⬛<br>⬛🟨⬛⬛⬛<br>🟩🟩🟩🟩🟩 | `U0xBVEUK`<br>`Q1JPVVAK`<br>`U05PV1kK`<br>`U01PS1kK` | 🟩⬛⬛⬛⬛<br>⬛⬛🟩⬛⬛<br>🟩⬛🟩⬛🟩<br>🟩🟩🟩🟩🟩 | 🙋🏾‍♀️🎭 |
 | **1999** 🔁 | -> | | `U09BUkUK`<br>`TElORFkK`<br>`TUVJVEgK`<br>`RVZJQ1QK`<br>`UVVJRVQK` | ⬛⬛⬛⬛🟨<br>⬛🟨⬛⬛⬛<br>⬛🟨🟩🟨⬛<br>🟨⬛🟩⬛🟩<br>🟩🟩🟩🟩🟩 | `U0xBVEUK`<br>`VElURVIK`<br>`UVVJRVQK` | ⬛⬛⬛🟨🟨<br>🟨🟨⬛🟩⬛<br>🟩🟩🟩🟩🟩 | 🤖 |
+| **2000** | -> | | `U09BUkUK`<br>`VVBMSVQK`<br>`U0FQUFkK` | 🟩⬛🟨⬛⬛<br>⬛🟨⬛⬛⬛<br>🟩🟩🟩🟩🟩 | `U0xBVEUK`<br>`Q1VSVlkK`<br>`R1JBU1AK`<br>`U0FQUFkK` | 🟩⬛🟨⬛⬛<br>⬛⬛⬛⬛🟩<br>⬛⬛🟨🟨🟨<br>🟩🟩🟩🟩🟩 | 🙋🏾‍♀️🎭 |
 ||
