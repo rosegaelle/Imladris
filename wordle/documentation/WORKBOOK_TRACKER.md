@@ -15,17 +15,17 @@
 ## Battle of the Bots 🆚
 
 ### Summary
-| Player | \# of Wins / 979 | Percentage |
+| Player | \# of Wins / 980 | Percentage |
 | ------ | ---------------- | ---------- |
 | 🏆🙋🏾‍♀️ | 6 | 0.61% |
 | 🎭 | 13 | 1.33% |
-| 🤖 | 219 | 22.37% |
+| 🤖 | 219 | 22.35% |
 ||
-| 🙋🏾‍♀️🎭 | 281 | 28.70% |
+| 🙋🏾‍♀️🎭 | 281 | 28.67% |
 | 🙋🏾‍♀️🤖 | 6 | 0.61% |
-| 🎭🤖 | 22 | 2.25% |
+| 🎭🤖 | 22 | 2.24% |
 ||
-| 🪢 | 432 | 44.13% |
+| 🪢 | 433 | 44.18% |
 ||
 
 ### Groundhog Day 🔁
@@ -2087,4 +2087,5 @@
 | **2017** | -> | | `U09BUkUK`<br>`TElOVFkK`<br>`R1VJTFQK` | ⬛⬛⬛⬛⬛<br>🟨🟨⬛🟨⬛<br>🟩🟩🟩🟩🟩 | `U0xBVEUK`<br>`R1JPVVQK`<br>`R1VJTFQK` | ⬛🟨⬛🟨⬛<br>🟩⬛⬛🟨🟩<br>🟩🟩🟩🟩🟩 | 🪢 |
 | **2018** | -> | | `U09BUkUK`<br>`UExJTksK`<br>`U0xFRVQK` | 🟩⬛⬛⬛🟨<br>⬛🟩⬛⬛⬛<br>🟩🟩🟩🟩🟩 | `U0xBVEUK`<br>`U0xFUFQK`<br>`U0xFRVQK` | 🟩🟩⬛🟨🟨<br>🟩🟩🟩⬛🟩<br>🟩🟩🟩🟩🟩 | 🪢 |
 | **2019** | -> | | `U09BUkUK`<br>`TElOVFkK`<br>`SU1QTFkK` | ⬛⬛⬛⬛⬛<br>🟨🟨⬛⬛🟩<br>🟩🟩🟩🟩🟩 | `U0xBVEUK`<br>`RElMTFkK`<br>`SU1QTFkK` | ⬛🟨⬛⬛⬛<br>⬛🟨⬛🟩🟩<br>🟩🟩🟩🟩🟩 | 🪢 |
+| **2020** | -> | | `U09BUkUK`<br>`TElOVFkK`<br>`R0lUQ0gK`<br>`VElNSUQK` | ⬛⬛⬛⬛⬛<br>⬛🟩⬛🟨⬛<br>⬛🟩🟨⬛⬛<br>🟩🟩🟩🟩🟩 | `U0xBVEUK`<br>`Q09VTlQK`<br>`VEhJUkQK`<br>`VElNSUQK` | ⬛⬛⬛🟨⬛<br>⬛⬛⬛⬛🟨<br>🟩⬛🟨⬛🟩<br>🟩🟩🟩🟩🟩 | 🪢 |
 ||
